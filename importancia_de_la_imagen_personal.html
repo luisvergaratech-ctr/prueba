@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Arte de Proyectarte | La Importancia de la Imagen Personal</title>
+    <!-- Carga de Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Fuente Inter de Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-indigo-600 selection:text-white">
+
+    <!-- Barra de Navegación -->
+    <header class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <a href="#" class="text-xl font-bold tracking-tight text-slate-900 flex items-center gap-2">
+                <span class="w-3 h-3 rounded-full bg-indigo-600"></span>
+                Imagen<span class="text-indigo-600">Lab</span>
+            </a>
+            <nav class="hidden md:flex space-x-8 text-sm font-medium text-slate-600">
+                <a href="#importancia" class="hover:text-indigo-600 transition-colors">¿Por qué importa?</a>
+                <a href="#pruebas" class="hover:text-indigo-600 transition-colors">Hacer Pruebas</a>
+                <a href="#simulador" class="hover:text-indigo-600 transition-colors">Test Rápido</a>
+            </nav>
+            <a href="#simulador" class="bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-medium px-4 py-2 rounded-full transition-all shadow-sm">
+                Probar Estilo
+            </a>
+        </div>
+    </header>
+
+    <!-- Sección Principal (Hero) -->
+    <section class="relative py-16 sm:py-24 overflow-hidden">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <!-- Texto Introductorio -->
+                <div class="space-y-6">
+                    <span class="inline-block py-1 px-3 rounded-full bg-indigo-100 text-indigo-700 text-xs font-semibold tracking-wide uppercase">
+                        Marca Personal & Estilo
+                    </span>
+                    <h1 class="text-4xl sm:text-5xl font-bold text-slate-900 leading-tight">
+                        Tu imagen habla antes de que digas una sola palabra.
+                    </h1>
+                    <p class="text-lg text-slate-600 leading-relaxed">
+                        La imagen personal no se trata de vanidad, sino de <strong>coherencia</strong>. Aprende por qué experimentar y hacer pruebas con tu estilo es la clave para descubrir cómo quieres presentarte ante el mundo.
+                    </p>
+                    <div class="flex flex-wrap gap-4 pt-2">
+                        <a href="#pruebas" class="bg-slate-900 hover:bg-slate-800 text-white font-medium px-6 py-3 rounded-xl transition-all shadow-md">
+                            Descubrir cómo hacer pruebas
+                        </a>
+                        <a href="#importancia" class="bg-white hover:bg-slate-100 text-slate-700 border border-slate-300 font-medium px-6 py-3 rounded-xl transition-all">
+                            Leer más
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Imagen de Referencia Hero -->
+                <div class="relative">
+                    <div class="aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl bg-slate-200">
+                        <img 
+                            src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=1000&q=80" 
+                            alt="Persona segura de sí misma con vestimenta profesional" 
+                            class="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
+                            onerror="this.onerror=null; this.src='https://placehold.co/800x600/e2e8f0/475569?text=Imagen+Personal+Profesional';"
+                        >
+                    </div>
+                    <!-- Tarjeta flotante decorativa -->
+                    <div class="hidden sm:block absolute -bottom-6 -left-6 bg-white p-4 rounded-xl shadow-lg border border-slate-100 max-w-xs">
+                        <p class="text-sm font-semibold text-slate-900">💡 Dato clave</p>
+                        <p class="text-xs text-slate-500 mt-1">Toma solo 7 segundos formar una primera impresión basada en nuestra apariencia y postura.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección: ¿Por qué es importante? -->
+    <section id="importancia" class="py-16 bg-white border-y border-slate-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-3xl font-bold text-slate-900">Los 3 Pilares de la Imagen Personal</h2>
+                <p class="text-slate-600 mt-3">Una buena imagen personal alinea quién eres por dentro con lo que proyectas por fuera.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Pilar 1 -->
+                <div class="bg-slate-50 p-6 rounded-2xl border border-slate-100 hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 bg-indigo-100 text-indigo-600 rounded-xl flex items-center justify-center text-xl font-bold mb-4">
+                        1
+                    </div>
+                    <h3 class="text-xl font-semibold text-slate-900 mb-2">Confianza y Seguridad</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Cuando te sientes cómodo y a gusto con lo que llevas puesto, tu postura cambia y tu seguridad aumenta automáticamente en reuniones o eventos.
+                    </p>
+                </div>
+
+                <!-- Pilar 2 -->
+                <div class="bg-slate-50 p-6 rounded-2xl border border-slate-100 hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 bg-indigo-100 text-indigo-600 rounded-xl flex items-center justify-center text-xl font-bold mb-4">
+                        2
+                    </div>
+                    <h3 class="text-xl font-semibold text-slate-900 mb-2">Credibilidad Profesional</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        El cuidado en los detalles demuestra respeto por ti mismo y por las personas con las que interactúas, generando confianza inmediata.
+                    </p>
+                </div>
+
+                <!-- Pilar 3 -->
+                <div class="bg-slate-50 p-6 rounded-2xl border border-slate-100 hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 bg-indigo-100 text-indigo-600 rounded-xl flex items-center justify-center text-xl font-bold mb-4">
+                        3
+                    </div>
+                    <h3 class="text-xl font-semibold text-slate-900 mb-2">Comunicación No Verbal</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Los colores, cortes y accesorios comunican tu personalidad (creativa, formal, accesible o dinámica) sin necesidad de explicarlo.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección: El Laboratorio (Hacer Pruebas) -->
+    <section id="pruebas" class="py-16 sm:py-24">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-12">
+                <span class="text-indigo-600 font-semibold text-sm uppercase tracking-wider">Experimentación</span>
+                <h2 class="text-3xl font-bold text-slate-900 mt-1">La Importancia de Hacer Pruebas</h2>
+                <p class="text-slate-600 mt-2 max-w-2xl">
+                    Nadie nace sabiendo cuál es su estilo ideal. Hacer pruebas frente al espejo, combinar prendas inusuales y probar nuevos colores es fundamental para evolucionar.
+                </p>
+            </div>
+
+            <!-- Galería de Referencias de Pruebas -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Tarjeta Prueba 1 -->
+                <article class="bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-200 flex flex-col">
+                    <div class="h-56 overflow-hidden bg-slate-200">
+                        <img 
+                            src="https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?auto=format&fit=crop&w=800&q=80" 
+                            alt="Selección de ropa y texturas en un armario" 
+                            class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                            onerror="this.onerror=null; this.src='https://placehold.co/600x400/e2e8f0/475569?text=Prueba+de+Prendas';"
+                        >
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-lg font-bold text-slate-900">1. Prueba de Combinaciones</h3>
+                            <p class="text-slate-600 text-sm mt-2">
+                                Dedica 20 minutos un fin de semana a mezclar prendas que nunca habías usado juntas. Tómate fotos para evaluar cómo se ven desde otra perspectiva.
+                            </p>
+                        </div>
+                        <span class="inline-block mt-4 text-xs font-medium text-indigo-600 bg-indigo-50 px-3 py-1 rounded-full w-fit">
+                            Armario Cápsula
+                        </span>
+                    </div>
+                </article>
+
+                <!-- Tarjeta Prueba 2 -->
+                <article class="bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-200 flex flex-col">
+                    <div class="h-56 overflow-hidden bg-slate-200">
+                        <img 
+                            src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=800&q=80" 
+                            alt="Paleta de colores para probar colorimetría" 
+                            class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                            onerror="this.onerror=null; this.src='https://placehold.co/600x400/e2e8f0/475569?text=Prueba+de+Color';"
+                        >
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-lg font-bold text-slate-900">2. Prueba de Colorimetría</h3>
+                            <p class="text-slate-600 text-sm mt-2">
+                                Acerca telas de distintos tonos (cálidos vs. fríos) a tu rostro con luz natural. Observa cuáles iluminan tu piel y cuáles te hacen lucir cansado.
+                            </p>
+                        </div>
+                        <span class="inline-block mt-4 text-xs font-medium text-indigo-600 bg-indigo-50 px-3 py-1 rounded-full w-fit">
+                            Luz y Tono
+                        </span>
+                    </div>
+                </article>
+
+                <!-- Tarjeta Prueba 3 -->
+                <article class="bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-200 flex flex-col">
+                    <div class="h-56 overflow-hidden bg-slate-200">
+                        <img 
+                            src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=80" 
+                            alt="Persona sonriendo con postura abierta y segura" 
+                            class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                            onerror="this.onerror=null; this.src='https://placehold.co/600x400/e2e8f0/475569?text=Prueba+de+Actitud';"
+                        >
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-lg font-bold text-slate-900">3. Prueba de Postura y Gestos</h3>
+                            <p class="text-slate-600 text-sm mt-2">
+                                Grábate hablando frente a la cámara durante 1 minuto. Analiza tu postura, contacto visual y expresión facial; la actitud es el 50% de tu imagen.
+                            </p>
+                        </div>
+                        <span class="inline-block mt-4 text-xs font-medium text-indigo-600 bg-indigo-50 px-3 py-1 rounded-full w-fit">
+                            Lenguaje Corporal
+                        </span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Interactiva: Simulador de Prueba de Estilo -->
+    <section id="simulador" class="py-16 bg-slate-900 text-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-bold">Haz una Prueba Rápida de Objetivo</h2>
+            <p class="text-slate-300 mt-2">Selecciona qué deseas proyectar hoy para recibir una recomendación de prueba práctica.</p>
+
+            <!-- Botones de selección -->
+            <div class="flex flex-wrap justify-center gap-3 mt-8" id="botones-objetivo">
+                <button onclick="mostrarConsejo('liderazgo')" class="btn-objetivo bg-indigo-600 text-white px-5 py-2.5 rounded-xl font-medium text-sm transition-all ring-2 ring-indigo-400">
+                    Autoridad y Liderazgo
+                </button>
+                <button onclick="mostrarConsejo('cercania')" class="btn-objetivo bg-slate-800 hover:bg-slate-700 text-slate-200 px-5 py-2.5 rounded-xl font-medium text-sm transition-all">
+                    Cercanía y Empatía
+                </button>
+                <button onclick="mostrarConsejo('creatividad')" class="btn-objetivo bg-slate-800 hover:bg-slate-700 text-slate-200 px-5 py-2.5 rounded-xl font-medium text-sm transition-all">
+                    Creatividad e Innovación
+                </button>
+            </div>
+
+            <!-- Caja de Resultado Dinámico -->
+            <div id="resultado-prueba" class="mt-8 bg-slate-800/80 border border-slate-700 p-6 sm:p-8 rounded-2xl text-left transition-all">
+                <div class="flex flex-col sm:flex-row gap-6 items-center">
+                    <img id="img-resultado" src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80" alt="Referencia de estilo" class="w-full sm:w-40 h-40 object-cover rounded-xl bg-slate-700" onerror="this.onerror=null; this.src='https://placehold.co/300x300/334155/f8fafc?text=Referencia';">
+                    <div>
+                        <span id="badge-resultado" class="text-xs font-semibold uppercase tracking-wider text-indigo-400">Prueba Recomendada</span>
+                        <h3 id="titulo-resultado" class="text-xl font-bold text-white mt-1">Líneas Estructuradas y Tonos Neutros</h3>
+                        <p id="texto-resultado" class="text-slate-300 text-sm mt-2 leading-relaxed">
+                            <strong>Reto de prueba:</strong> Combina una prenda estructurada (como un blazer o camisa bien planchada) en azul marino, gris o negro con un calzado impecable. Observa cómo cambia el trato que recibes durante el día.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pie de Página -->
+    <footer class="bg-white border-t border-slate-200 py-8 text-center text-sm text-slate-500">
+        <div class="max-w-6xl mx-auto px-4">
+            <p>© 2026 ImagenLab — Página de referencia educativa sobre Imagen Personal y Experimentación.</p>
+            <p class="mt-1 text-xs text-slate-400">Imágenes de referencia obtenidas de Unsplash.</p>
+        </div>
+    </footer>
+
+    <!-- Lógica JavaScript para el Simulador Interactivo -->
+    <script>
+        // Datos para las pruebas interactivas
+        const consejos = {
+            liderazgo: {
+                titulo: "Líneas Estructuradas y Tonos Neutros",
+                texto: "Reto de prueba: Combina una prenda estructurada (como un blazer o camisa bien planchada) en azul marino, gris o negro con un calzado impecable. Observa cómo cambia el trato que recibes durante el día.",
+                imagen: "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80"
+            },
+            cercania: {
+                titulo: "Texturas Suaves y Colores Cálidos",
+                texto: "Reto de prueba: Prueba usar tejidos suaves (algodón, punto) en tonos tierra, beige o azul claro. Mantén una sonrisa abierta y evita cruzar los brazos en tu próxima conversación.",
+                imagen: "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=400&q=80"
+            },
+            creatividad: {
+                titulo: "Contraste de Color y Accesorios Únicos",
+                texto: "Reto de prueba: Toma un atuendo básico y añade un elemento focal inesperado: unas gafas con personalidad, un reloj llamativo o zapatos de un color vibrante.",
+                imagen: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80"
+            }
+        };
+
+        function mostrarConsejo(tipo) {
+            try {
+                const data = consejos[tipo];
+                if (!data) return;
+
+                // Actualizar contenido
+                document.getElementById('titulo-resultado').textContent = data.titulo;
+                document.getElementById('texto-resultado').innerHTML = `<strong>${data.texto.split(':')[0]}:</strong>${data.texto.split(':')[1]}`;
+                document.getElementById('img-resultado').src = data.imagen;
+
+                // Actualizar estilos de los botones
+                const botones = document.querySelectorAll('.btn-objetivo');
+                botones.forEach(btn => {
+                    btn.className = "btn-objetivo bg-slate-800 hover:bg-slate-700 text-slate-200 px-5 py-2.5 rounded-xl font-medium text-sm transition-all";
+                });
+
+                // Resaltar botón activo
+                event.currentTarget.className = "btn-objetivo bg-indigo-600 text-white px-5 py-2.5 rounded-xl font-medium text-sm transition-all ring-2 ring-indigo-400";
+            } catch (error) {
+                console.error("Error al cambiar el consejo:", error);
+            }
+        }
+    </script>
+</body>
+</html>
